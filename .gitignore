@@ -1,0 +1,35 @@
+# === macOS System Files ===
+.DS_Store
+.AppleDouble
+.LSOverride
+Icon_
+._*
+.Spotlight-V100
+.Trashes
+
+# === Python & Jupyter Notebooks ===
+__pycache__/
+*.py[cod]
+*$py.class
+*.elc
+.ipynb_checkpoints/
+.virtual_documents/
+.anaconda_projects/
+.pytest_cache/
+.tox/
+.coverage
+htmlcov/
+
+# === Virtual Environments ===
+venv/
+.venv/
+env/
+.env
+ENV/
+bin/
+include/
+lib/
+share/
+
+# === Project Specific Extensions ===
+*.csv
